@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "code\\GetCredential.cs",
+      "uniqueId": "00c672ca-ebcc-4f67-a191-26a30a4a8d0d",
+      "type": "process"
+    },
+    {
+      "filePath": "code\\PerformLogin.cs",
+      "uniqueId": "ec1bcd87-90e9-472f-a085-0ec536c6b692",
+      "type": "process"
+    },
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b37c001f-51f8-40a5-bc2b-1e4dba14fdc2",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "out_items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "Workflow1.cs",
+      "uniqueId": "b5ffcb3d-1214-40b5-badd-9c35fbea4155",
+      "type": "process"
+    }
+  ]
+}

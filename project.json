@@ -1,0 +1,77 @@
+{
+  "name": "ACME2",
+  "projectId": "36808727-4352-4f64-bf7d-8204b2feb2ab",
+  "description": "Blank Process",
+  "main": "code\\GetCredential.cs",
+  "dependencies": {
+    "UiPath.CodedWorkflows": "[24.10.2]",
+    "UiPath.System.Activities": "[26.6.0]",
+    "UiPath.UIAutomation.Activities": "[26.10.0]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.196.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b37c001f-51f8-40a5-bc2b-1e4dba14fdc2",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "code\\GetCredential.cs",
+      "uniqueId": "00c672ca-ebcc-4f67-a191-26a30a4a8d0d",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "code\\PerformLogin.cs",
+      "uniqueId": "ec1bcd87-90e9-472f-a085-0ec536c6b692",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "Workflow1.cs",
+      "uniqueId": "b5ffcb3d-1214-40b5-badd-9c35fbea4155",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

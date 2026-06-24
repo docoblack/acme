@@ -1,0 +1,6 @@
+{
+  "Name": "ACME2",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "code\\GetCredential.cs"
+}
